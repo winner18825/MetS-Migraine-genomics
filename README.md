@@ -1,8 +1,4 @@
-# Shared genetic architecture between metabolic syndrome-related traits and migraine
-
-Analysis code for the study **"Shared genetic architecture between metabolic
-syndrome-related traits and migraine: integrative genomic and transcriptomic
-evidence."**
+# Component-specific genetic overlap between metabolic syndrome-related traits and migraine
 
 This repository contains the scripts needed to reproduce the cross-trait
 analyses reported in the paper, from publicly available GWAS summary
