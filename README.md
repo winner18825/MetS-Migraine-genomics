@@ -1,5 +1,9 @@
 # Component-specific genetic overlap between metabolic syndrome-related traits and migraine
 
+Analysis code for the study **"Component-specific genetic overlap between
+metabolic syndrome-related traits and migraine: an integrative genomic
+and transcriptomic dissection."**
+
 This repository contains the scripts needed to reproduce the cross-trait
 analyses reported in the paper, from publicly available GWAS summary
 statistics.
